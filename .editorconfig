@@ -16,12 +16,12 @@ indent_style = tab
 indent_size = 8
 tab_width = 8
 
-[{client,lib}/**.{c,h}]
+[*.{c,h}]
 indent_style = tab
 indent_size = 8
 tab_width = 8
 
-[server/cf/**.ts]
+[*.ts]
 indent_size = 2
 
 [*.md]
